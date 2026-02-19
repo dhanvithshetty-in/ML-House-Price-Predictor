@@ -16,8 +16,8 @@ I created a custom dataset of 20 properties with the following features:
 I utilized **Scikit-Learn's Linear Regression** model. The data was split into **80% Training** and **20% Testing** sets to evaluate how the model performs on unseen data.
 
 ## 📈 Results
-- **MAE (Mean Absolute Error):** [Insert your MAE value here, e.g., 5420.50]
-- **R² Score:** [Insert your R2 score here, e.g., 0.94]
+- **MAE (Mean Absolute Error):** 10542.48
+- **R² Score:** 0.9142
 - **Feature Importance:** After analyzing the coefficients, **Square Footage (Sq_Ft)** was the most important feature. While the bedroom coefficient was numerically larger, the wide range of square footage had a much higher impact on the final price prediction.
 
 
